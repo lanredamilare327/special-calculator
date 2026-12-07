@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Calculator</title>
-  <link rel="stylesheet" href="styles/10j.css">
+  <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
 <p class="js-calculation calculation"></p>
@@ -146,27 +146,7 @@ saveCalculation();
   clear
 </button>
 
-  <script>
-   
-    let calculation = localStorage.getItem('calculation') || '';
-
-    displayCalculator();
-    
-    function updateCalculation (value) {
-      calculation += value;
-      displayCalculator();
-      saveCalculation();
-    };
-
-    //optional, for reusing of code
-    function saveCalculation () {
-      localStorage.setItem('calculation', calculation);
-    };
-
-    function displayCalculator () {
-const jsMessage = document.querySelector('.js-calculation')
-jsMessage.innerHTML = calculation
-    };
+  <script src="scripts/app.js">
   </script>
 </body>
 </html>
